@@ -168,6 +168,8 @@ The [Gio](https://git.sr.ht/~eliasnaur/gio) 项目包括一个基于 [the Pathfi
 
 这个[golang.org/x/image/font/sfnt](https://godoc.org/golang.org/x/image/font/sfnt)包解析 SFNT 字体文件格式，包括 TrueType 和 OpenType 
 
+[onefont](https://recursiveai.org/onefont/)（[代码仓库](https://github.com/recursive-ai-oss/onefont-go)）是纯 Go 的字体解析与 OpenType 文本塑形库（无需 cgo，不依赖 HarfBuzz），支持 Unicode 双向文本、断行和字体回退，并为阿拉伯文、印度系文字、高棉文和泰文等复杂文字提供塑形。
+
 [pixfont](https://github.com/pbnjay/pixfont) 是一个简单、轻量级的 Go 像素字体（又名位图字体）包，可与标准 image/draw 包配合使用
 
 ### CAD 相关
