@@ -179,6 +179,8 @@ The [Gio](https://git.sr.ht/~eliasnaur/gio) project includes an efficient vector
 
 The [golang.org/x/image/font/sfnt](https://godoc.org/golang.org/x/image/font/sfnt) package parses SFNT font file formats, including TrueType and OpenType.
 
+[onefont](https://recursiveai.org/onefont/) ([repository](https://github.com/recursive-ai-oss/onefont-go)) is a pure-Go font parser and OpenType text shaper (no cgo, no HarfBuzz), with Unicode bidi, line breaking and font fallback, and shapers for complex scripts such as Arabic, Indic, Khmer and Thai.
+
 [pixfont](https://github.com/pbnjay/pixfont) is a simple, lightweight Pixel Font (aka bitmap fonts) package for Go that works with the standard image/draw package
 
 ### CAD related
